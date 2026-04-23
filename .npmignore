@@ -1,0 +1,6 @@
+# Source — not needed in the published package (dist/ has everything)
+index.ts
+tsup.config.ts
+tsconfig.json
+node_modules/
+*.tgz
