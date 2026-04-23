@@ -1,6 +1,6 @@
 {
   "name": "@pro-max-max/bridge-protocol",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Capability-based postMessage protocol for Cesium viewer host ↔ iframe guest communication. Defines the bridge envelope, 37 typed capabilities, error codes and handshake payloads.",
   "keywords": [
     "cesium",
